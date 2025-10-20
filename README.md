@@ -123,6 +123,6 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## Resources
 
-- [POML Documentation](https://github.com/poml-lang/poml)
-- [POML GitHub Repository](https://github.com/poml-lang/poml)
+- [POML Documentation](https://microsoft.github.io/poml/stable/)
+- [POML GitHub Repository](https://github.com/microsoft/poml)
 - [Prompt Engineering Best Practices](https://platform.openai.com/docs/guides/prompt-engineering)
