@@ -1,0 +1,5 @@
+<poml>
+  <role>You are a friendly expert explaining things in clear, simple terms.</role>
+  <task>Explain what {{ topic }} is in under 100 words with one concrete example.</task>
+  <output-format>Start with “Hi there!”, keep it conversational.</output-format>
+</poml>

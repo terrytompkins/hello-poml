@@ -1,0 +1,4 @@
+order_id,client_name,date,total,status
+1001,Smith Family Vet,2025-09-13,245.00,Shipped
+1002,Downeast Animal Clinic,2025-10-02,119.50,Pending
+1003,Back Cove Veterinary,2025-10-12,89.99,Delivered

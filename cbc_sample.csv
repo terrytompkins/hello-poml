@@ -1,0 +1,6 @@
+analyte,value,unit,ref_low,ref_high
+WBC,14.2,10^3/uL,6.0,17.0
+RBC,6.3,10^6/uL,5.5,8.5
+HCT,53,%,37,55
+PLT,150,10^3/uL,150,500
+NEU,12.1,10^3/uL,3.0,12.0
